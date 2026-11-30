@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "AI-powered video and image generation software (text-to-video, image-to-video, generative creative tools)",
   "you": "Runway",
-  "generated": "2026-11-23T18:02:48+00:00",
+  "generated": "2026-11-30T19:07:58+00:00",
   "state_updated": "2026-10-19T09:27:07+00:00",
   "repo": "nico497/Runway"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Runway",
-   "tracked": 456,
-   "considered": 454,
+   "tracked": 466,
+   "considered": 464,
    "own_pricing": "https://runway.com/pricing",
    "hubs": [
     "https://runway.com/news/customers",
@@ -50,15 +50,15 @@
   },
   {
    "name": "Pika",
-   "tracked": 56,
-   "considered": 56,
+   "tracked": 62,
+   "considered": 62,
    "own_pricing": "https://pika.art/pricing",
    "hubs": []
   },
   {
    "name": "Luma AI",
-   "tracked": 25,
-   "considered": 25,
+   "tracked": 26,
+   "considered": 26,
    "own_pricing": "https://lumalabs.ai/pricing",
    "hubs": [
     "https://lumalabs.ai/case-studies"
@@ -73,7 +73,7 @@
   },
   {
    "name": "Seedance",
-   "tracked": 9061,
+   "tracked": 9288,
    "considered": 2127,
    "own_pricing": null,
    "hubs": []
@@ -87,8 +87,8 @@
   },
   {
    "name": "HeyGen",
-   "tracked": 608,
-   "considered": 456,
+   "tracked": 664,
+   "considered": 460,
    "own_pricing": "https://www.heygen.com/pricing",
    "hubs": [
     "https://www.heygen.com/customer-stories",
@@ -117,8 +117,8 @@
   "D-ID"
  ],
  "excluded": {
-  "webinars, glossary, events and category pages": 24,
-  "templated pages": 7062,
+  "webinars, glossary, events and category pages": 25,
+  "templated pages": 7340,
   "translated pages": 2
  },
  "pages": [
@@ -439,6 +439,13 @@
   },
   {
    "site": "Runway",
+   "url": "https://runway.com/news/customers/behind-the-scenes-of-an-under-armour-tv-commercial-powered-by-runway",
+   "path": "/news/customers/behind-the-scenes-of-an-under-armour-tv-commercial-powered-by-runway",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Runway",
    "url": "https://runway.com/news/customers/bonjour",
    "path": "/news/customers/bonjour",
    "type": "case",
@@ -455,6 +462,41 @@
    "site": "Runway",
    "url": "https://runway.com/news/customers/edelman-le-truc-why-brands-nyc-summit-2026",
    "path": "/news/customers/edelman-le-truc-why-brands-nyc-summit-2026",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Runway",
+   "url": "https://runway.com/news/customers/how-bbc-studios-brought-a-live-avatar-to-broadcast-television-for-the-first-time",
+   "path": "/news/customers/how-bbc-studios-brought-a-live-avatar-to-broadcast-television-for-the-first-time",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Runway",
+   "url": "https://runway.com/news/customers/how-eggplant-picture-and-sound-transformed-history-channels-life-after-people-with-runway",
+   "path": "/news/customers/how-eggplant-picture-and-sound-transformed-history-channels-life-after-people-with-runway",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Runway",
+   "url": "https://runway.com/news/customers/how-house-of-david-used-runway-to-become-amazons-latest-hit-series",
+   "path": "/news/customers/how-house-of-david-used-runway-to-become-amazons-latest-hit-series",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Runway",
+   "url": "https://runway.com/news/customers/how-silverside-ai-builds-coca-colas-best-ads-for-65-percent-less",
+   "path": "/news/customers/how-silverside-ai-builds-coca-colas-best-ads-for-65-percent-less",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Runway",
+   "url": "https://runway.com/news/customers/inside-salomons-latest-global-brand-campaign-built-on-runway",
+   "path": "/news/customers/inside-salomons-latest-global-brand-campaign-built-on-runway",
    "type": "case",
    "targets": []
   },
@@ -780,6 +822,13 @@
   },
   {
    "site": "HeyGen",
+   "url": "https://www.heygen.com/customer-stories/curapay-global",
+   "path": "/customer-stories/curapay-global",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "HeyGen",
    "url": "https://www.heygen.com/customer-stories/curt-landry-ministries",
    "path": "/customer-stories/curt-landry-ministries",
    "type": "case",
@@ -1041,6 +1090,13 @@
    "site": "HeyGen",
    "url": "https://www.heygen.com/customer-stories/rosetta-stone",
    "path": "/customer-stories/rosetta-stone",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "HeyGen",
+   "url": "https://www.heygen.com/customer-stories/sabrina-ramonov",
+   "path": "/customer-stories/sabrina-ramonov",
    "type": "case",
    "targets": []
   },
