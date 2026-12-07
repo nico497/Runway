@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "AI-powered video and image generation software (text-to-video, image-to-video, generative creative tools)",
   "you": "Runway",
-  "generated": "2026-11-30T19:07:58+00:00",
+  "generated": "2026-12-07T19:14:20+00:00",
   "state_updated": "2026-10-19T09:27:07+00:00",
   "repo": "nico497/Runway"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Runway",
-   "tracked": 466,
-   "considered": 464,
+   "tracked": 471,
+   "considered": 469,
    "own_pricing": "https://runway.com/pricing",
    "hubs": [
     "https://runway.com/news/customers",
@@ -50,8 +50,8 @@
   },
   {
    "name": "Pika",
-   "tracked": 62,
-   "considered": 62,
+   "tracked": 126,
+   "considered": 126,
    "own_pricing": "https://pika.art/pricing",
    "hubs": []
   },
@@ -73,8 +73,8 @@
   },
   {
    "name": "Seedance",
-   "tracked": 9288,
-   "considered": 2127,
+   "tracked": 9469,
+   "considered": 2129,
    "own_pricing": null,
    "hubs": []
   },
@@ -87,8 +87,8 @@
   },
   {
    "name": "HeyGen",
-   "tracked": 664,
-   "considered": 460,
+   "tracked": 665,
+   "considered": 461,
    "own_pricing": "https://www.heygen.com/pricing",
    "hubs": [
     "https://www.heygen.com/customer-stories",
@@ -118,7 +118,7 @@
  ],
  "excluded": {
   "webinars, glossary, events and category pages": 25,
-  "templated pages": 7340,
+  "templated pages": 7519,
   "translated pages": 2
  },
  "pages": [
@@ -462,6 +462,13 @@
    "site": "Runway",
    "url": "https://runway.com/news/customers/edelman-le-truc-why-brands-nyc-summit-2026",
    "path": "/news/customers/edelman-le-truc-why-brands-nyc-summit-2026",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Runway",
+   "url": "https://runway.com/news/customers/gpj",
+   "path": "/news/customers/gpj",
    "type": "case",
    "targets": []
   },
