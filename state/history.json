@@ -383,6 +383,54 @@
      "pages": 475
     }
    }
+  },
+  {
+   "week": "2026-W51",
+   "date": "2026-12-15T01:31:16+00:00",
+   "sites": {
+    "Runway": {
+     "new": 5,
+     "updated": 3,
+     "removed": 0,
+     "pages": 387
+    },
+    "Pika": {
+     "new": 9,
+     "updated": 5,
+     "removed": 0,
+     "pages": 136
+    },
+    "Luma AI": {
+     "new": 0,
+     "updated": 4,
+     "removed": 0,
+     "pages": 26
+    },
+    "Kling AI": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Seedance": {
+     "new": 7,
+     "updated": 0,
+     "removed": 0,
+     "pages": 2128
+    },
+    "Google Veo": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "HeyGen": {
+     "new": 0,
+     "updated": 59,
+     "removed": 0,
+     "pages": 475
+    }
+   }
   }
  ]
 }
