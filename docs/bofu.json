@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "AI-powered video and image generation software (text-to-video, image-to-video, generative creative tools)",
   "you": "Runway",
-  "generated": "2026-12-15T01:35:48+00:00",
+  "generated": "2026-12-21T15:09:28+00:00",
   "state_updated": "2026-10-19T09:27:07+00:00",
   "repo": "nico497/Runway"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "Runway",
-   "tracked": 476,
-   "considered": 474,
+   "tracked": 510,
+   "considered": 507,
    "own_pricing": "https://runway.com/pricing",
    "hubs": [
     "https://runway.com/news/customers",
@@ -50,15 +50,15 @@
   },
   {
    "name": "Pika",
-   "tracked": 251,
-   "considered": 136,
+   "tracked": 264,
+   "considered": 145,
    "own_pricing": "https://pika.art/pricing",
    "hubs": []
   },
   {
    "name": "Luma AI",
-   "tracked": 26,
-   "considered": 26,
+   "tracked": 27,
+   "considered": 27,
    "own_pricing": "https://lumalabs.ai/pricing",
    "hubs": [
     "https://lumalabs.ai/case-studies"
@@ -73,7 +73,7 @@
   },
   {
    "name": "Seedance",
-   "tracked": 9710,
+   "tracked": 9924,
    "considered": 2136,
    "own_pricing": null,
    "hubs": []
@@ -87,8 +87,8 @@
   },
   {
    "name": "HeyGen",
-   "tracked": 665,
-   "considered": 461,
+   "tracked": 679,
+   "considered": 474,
    "own_pricing": "https://www.heygen.com/pricing",
    "hubs": [
     "https://www.heygen.com/customer-stories",
@@ -117,11 +117,20 @@
   "D-ID"
  ],
  "excluded": {
-  "webinars, glossary, events and category pages": 25,
-  "templated pages": 7868,
+  "webinars, glossary, events and category pages": 27,
+  "templated pages": 8086,
   "translated pages": 2
  },
  "pages": [
+  {
+   "site": "Runway",
+   "url": "https://runway.com/sora-api-alternative",
+   "path": "/sora-api-alternative",
+   "type": "alt",
+   "targets": [
+    "OpenAI Sora"
+   ]
+  },
   {
    "site": "Runway",
    "url": "https://runway.com/customers/48-hours-to-generate-a-film",
@@ -460,6 +469,13 @@
   },
   {
    "site": "Runway",
+   "url": "https://runway.com/news/customers/datta",
+   "path": "/news/customers/datta",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Runway",
    "url": "https://runway.com/news/customers/edelman-le-truc-why-brands-nyc-summit-2026",
    "path": "/news/customers/edelman-le-truc-why-brands-nyc-summit-2026",
    "type": "case",
@@ -497,6 +513,13 @@
    "site": "Runway",
    "url": "https://runway.com/news/customers/how-silverside-ai-builds-coca-colas-best-ads-for-65-percent-less",
    "path": "/news/customers/how-silverside-ai-builds-coca-colas-best-ads-for-65-percent-less",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Runway",
+   "url": "https://runway.com/news/customers/imagine-documentaries",
+   "path": "/news/customers/imagine-documentaries",
    "type": "case",
    "targets": []
   },
@@ -562,6 +585,15 @@
    "path": "/news/customers/world-juggling-federation",
    "type": "case",
    "targets": []
+  },
+  {
+   "site": "Pika",
+   "url": "https://pika.art/blog/best-runway-alternatives",
+   "path": "/blog/best-runway-alternatives",
+   "type": "alt",
+   "targets": [
+    "Runway"
+   ]
   },
   {
    "site": "Seedance",
